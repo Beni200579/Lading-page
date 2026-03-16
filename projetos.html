@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="pt-PT" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projetos | Ebenezer Felismino</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            400: '#4ade80',
+                            500: '#22c55e',
+                        },
+                        dark: '#030712',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #030712;
+            color: #f8fafc;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.02);
+            /* Mais transparente */
+            backdrop-filter: blur(8px);
+            /* Blur mais leve */
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            /* Borda mais suave */
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            border-left: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+            /* Sombra mais leve */
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(34, 197, 94, 0.3);
+            box-shadow: 0 8px 32px 0 rgba(34, 197, 94, 0.15);
+            transform: translateY(-5px);
+        }
+
+        .text-gradient {
+            background: linear-gradient(to right, #4ade80, #06b6d4, #4ade80);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-brand-500 selection:text-white relative">
+
+    <!-- Fundo de Imagem (Essencial para destacar o Glassmorphism) -->
+    <div class="fixed inset-0 w-full h-full z-[-2]">
+        <img src="public/bg_real_office.png" class="w-full h-full object-cover opacity-80"
+            alt="UI/UX Workspace Background">
+        <div class="absolute inset-0 bg-dark/40"></div>
+    </div>
+
+    <!-- Navbar Simples -->
+    <header class="border-b border-white/5 bg-dark/20 backdrop-blur-md sticky top-0 z-50">
+        <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
+            <a href="index.html" class="text-2xl font-black tracking-tighter hover:opacity-80 transition">Ebenezer
+                Felismino<span class="text-brand-400">.</span></a>
+            <a href="index.html" class="text-sm font-medium text-slate-300 hover:text-white flex items-center gap-2">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+                </svg>
+                Voltar à página principal
+            </a>
+        </nav>
+    </header>
+
+    <main class="mx-auto max-w-6xl px-6 py-24">
+        <div class="mb-16">
+            <h1 class="text-5xl font-black tracking-tight mb-4">Galeria de <span class="text-brand-400">Projetos</span>
+            </h1>
+            <p class="text-xl text-slate-400 max-w-2xl">Uma coleção de trabalhos focados em interfaces limpas, código
+                natural e experiências reais.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <img src="pr/Captura%20de%20Tela%20(309).png" alt="Projeto 309"
+                        class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" />
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Design Estático</div>
+                    <h3 class="text-2xl font-bold mb-3">Projeto 309</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Visualização estática da interface do projeto
+                        demonstrando o design system e a responsividade.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">UI/UX</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Design</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <img src="pr/Captura%20de%20Tela%20(310).png" alt="Projeto 310"
+                        class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" />
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Design Estático</div>
+                    <h3 class="text-2xl font-bold mb-3">Projeto 310</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Visualização estática da interface do projeto
+                        demonstrando o design system e a responsividade.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">UI/UX</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Design</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <img src="pr/Captura%20de%20Tela%20(311).png" alt="Projeto 311"
+                        class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" />
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Design Estático</div>
+                    <h3 class="text-2xl font-bold mb-3">Projeto 311</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Visualização estática da interface do projeto
+                        demonstrando o design system e a responsividade.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">UI/UX</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Design</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <img src="pr/Captura%20de%20Tela%20(312).png" alt="Projeto 312"
+                        class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" />
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Design Estático</div>
+                    <h3 class="text-2xl font-bold mb-3">Projeto 312</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Visualização estática da interface do projeto
+                        demonstrando o design system e a responsividade.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">UI/UX</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Design</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <img src="pr/Captura%20de%20tela%202026-03-14%20130029.png" alt="Interface 2026-03-14 130029"
+                        class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" />
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Visualização</div>
+                    <h3 class="text-2xl font-bold mb-3">Interface 2026-03-14 130029</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Captura de tela detalhando os componentes do projeto num
+                        contexto de uso real.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interface</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Front-end</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <img src="pr/Captura%20de%20tela%202026-03-14%20130146.png" alt="Interface 2026-03-14 130146"
+                        class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" />
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Visualização</div>
+                    <h3 class="text-2xl font-bold mb-3">Interface 2026-03-14 130146</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Captura de tela detalhando os componentes do projeto num
+                        contexto de uso real.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interface</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Front-end</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <img src="pr/Captura%20de%20tela%202026-03-14%20130237.png" alt="Interface 2026-03-14 130237"
+                        class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" />
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Visualização</div>
+                    <h3 class="text-2xl font-bold mb-3">Interface 2026-03-14 130237</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Captura de tela detalhando os componentes do projeto num
+                        contexto de uso real.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interface</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Front-end</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <img src="pr/Captura%20de%20tela%202026-03-14%20132708.png" alt="Interface 2026-03-14 132708"
+                        class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" />
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Visualização</div>
+                    <h3 class="text-2xl font-bold mb-3">Interface 2026-03-14 132708</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Captura de tela detalhando os componentes do projeto num
+                        contexto de uso real.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interface</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Front-end</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <img src="pr/Captura%20de%20tela%202026-03-14%20132759.png" alt="Interface 2026-03-14 132759"
+                        class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" />
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Visualização</div>
+                    <h3 class="text-2xl font-bold mb-3">Interface 2026-03-14 132759</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Captura de tela detalhando os componentes do projeto num
+                        contexto de uso real.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interface</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Front-end</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <img src="pr/Captura%20de%20tela%202026-03-14%20132828.png" alt="Interface 2026-03-14 132828"
+                        class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" />
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Visualização</div>
+                    <h3 class="text-2xl font-bold mb-3">Interface 2026-03-14 132828</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Captura de tela detalhando os componentes do projeto num
+                        contexto de uso real.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interface</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Front-end</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <img src="pr/Captura%20de%20tela%202026-03-14%20134309.png" alt="Interface 2026-03-14 134309"
+                        class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" />
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Visualização</div>
+                    <h3 class="text-2xl font-bold mb-3">Interface 2026-03-14 134309</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Captura de tela detalhando os componentes do projeto num
+                        contexto de uso real.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interface</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Front-end</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <img src="pr/Captura%20de%20tela%202026-03-14%20134916.png" alt="Interface 2026-03-14 134916"
+                        class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" />
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Visualização</div>
+                    <h3 class="text-2xl font-bold mb-3">Interface 2026-03-14 134916</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Captura de tela detalhando os componentes do projeto num
+                        contexto de uso real.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interface</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Front-end</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <source src="pr/Gravando%202026-03-14%20130411.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Vídeo</div>
+                    <h3 class="text-2xl font-bold mb-3">Demonstração 2026-03-14 130411</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Gravação de tela demonstrando o fluxo de interação,
+                        animações e a experiência de usuário.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interação</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Fluxo</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <source src="pr/Gravando%202026-03-14%20131207.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Vídeo</div>
+                    <h3 class="text-2xl font-bold mb-3">Demonstração 2026-03-14 131207</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Gravação de tela demonstrando o fluxo de interação,
+                        animações e a experiência de usuário.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interação</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Fluxo</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <source src="pr/Gravando%202026-03-14%20132212.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Vídeo</div>
+                    <h3 class="text-2xl font-bold mb-3">Demonstração 2026-03-14 132212</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Gravação de tela demonstrando o fluxo de interação,
+                        animações e a experiência de usuário.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interação</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Fluxo</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <source src="pr/Gravando%202026-03-14%20133842.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Vídeo</div>
+                    <h3 class="text-2xl font-bold mb-3">Demonstração 2026-03-14 133842</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Gravação de tela demonstrando o fluxo de interação,
+                        animações e a experiência de usuário.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interação</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Fluxo</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <source src="pr/Gravando%202026-03-14%20134013.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Vídeo</div>
+                    <h3 class="text-2xl font-bold mb-3">Demonstração 2026-03-14 134013</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Gravação de tela demonstrando o fluxo de interação,
+                        animações e a experiência de usuário.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interação</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Fluxo</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <source src="pr/Gravando%202026-03-14%20134141.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Vídeo</div>
+                    <h3 class="text-2xl font-bold mb-3">Demonstração 2026-03-14 134141</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Gravação de tela demonstrando o fluxo de interação,
+                        animações e a experiência de usuário.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interação</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Fluxo</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <source src="pr/Gravando%202026-03-14%20135744.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Vídeo</div>
+                    <h3 class="text-2xl font-bold mb-3">Demonstração 2026-03-14 135744</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Gravação de tela demonstrando o fluxo de interação,
+                        animações e a experiência de usuário.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interação</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Fluxo</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <source src="pr/Gravando%202026-03-14%20135950.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Vídeo</div>
+                    <h3 class="text-2xl font-bold mb-3">Demonstração 2026-03-14 135950</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Gravação de tela demonstrando o fluxo de interação,
+                        animações e a experiência de usuário.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interação</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Fluxo</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <source src="pr/Gravando%202026-03-14%20140055.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Vídeo</div>
+                    <h3 class="text-2xl font-bold mb-3">Demonstração 2026-03-14 140055</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Gravação de tela demonstrando o fluxo de interação,
+                        animações e a experiência de usuário.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interação</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Fluxo</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <source src="pr/Gravando%202026-03-14%20140207.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Vídeo</div>
+                    <h3 class="text-2xl font-bold mb-3">Demonstração 2026-03-14 140207</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Gravação de tela demonstrando o fluxo de interação,
+                        animações e a experiência de usuário.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interação</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Fluxo</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <source src="pr/Gravando%202026-03-14%20141118.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Vídeo</div>
+                    <h3 class="text-2xl font-bold mb-3">Demonstração 2026-03-14 141118</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Gravação de tela demonstrando o fluxo de interação,
+                        animações e a experiência de usuário.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interação</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Fluxo</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <source src="pr/Gravando%202026-03-14%20141221.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Vídeo</div>
+                    <h3 class="text-2xl font-bold mb-3">Demonstração 2026-03-14 141221</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Gravação de tela demonstrando o fluxo de interação,
+                        animações e a experiência de usuário.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interação</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Fluxo</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <source src="pr/Gravando%202026-03-14%20141354.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Vídeo</div>
+                    <h3 class="text-2xl font-bold mb-3">Demonstração 2026-03-14 141354</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Gravação de tela demonstrando o fluxo de interação,
+                        animações e a experiência de usuário.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interação</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Fluxo</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <source src="pr/Gravando%202026-03-14%20141502.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Vídeo</div>
+                    <h3 class="text-2xl font-bold mb-3">Demonstração 2026-03-14 141502</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Gravação de tela demonstrando o fluxo de interação,
+                        animações e a experiência de usuário.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interação</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Fluxo</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <source src="pr/Gravando%202026-03-14%20141635.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Vídeo</div>
+                    <h3 class="text-2xl font-bold mb-3">Demonstração 2026-03-14 141635</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Gravação de tela demonstrando o fluxo de interação,
+                        animações e a experiência de usuário.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interação</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Fluxo</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <source src="pr/Gravando%202026-03-14%20141756.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Vídeo</div>
+                    <h3 class="text-2xl font-bold mb-3">Demonstração 2026-03-14 141756</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Gravação de tela demonstrando o fluxo de interação,
+                        animações e a experiência de usuário.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interação</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Fluxo</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <source src="pr/Gravando%202026-03-14%20141913.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Vídeo</div>
+                    <h3 class="text-2xl font-bold mb-3">Demonstração 2026-03-14 141913</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Gravação de tela demonstrando o fluxo de interação,
+                        animações e a experiência de usuário.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interação</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Fluxo</span>
+                    </div>
+                </div>
+            </article>
+            <article class="glass-card rounded-3xl overflow-hidden group">
+                <div
+                    class="aspect-video overflow-hidden bg-slate-900 flex items-center justify-center relative border-b border-white/5">
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <source src="pr/Gravando%202026-03-14%20142001.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-8">
+                    <div class="text-brand-400 text-xs font-bold tracking-widest uppercase mb-3">Vídeo</div>
+                    <h3 class="text-2xl font-bold mb-3">Demonstração 2026-03-14 142001</h3>
+                    <p class="text-slate-400 mb-6 line-clamp-3">Gravação de tela demonstrando o fluxo de interação,
+                        animações e a experiência de usuário.</p>
+                    <div class="flex gap-3">
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Interação</span>
+                        <span
+                            class="px-3 py-1 rounded bg-white/5 text-xs text-slate-300 border border-white/5">Fluxo</span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <footer class="border-t border-white/5 py-10 mt-10 text-center text-slate-500">
+        <p>© 2026 Ebenezer Felismino.</p>
+    </footer>
+</body>
+
+</html>
